@@ -269,6 +269,17 @@
   font-size: var(--size-base);
 }
 
+.project-page__overview-link {
+  color: #60a5fa;
+  text-decoration: underline;
+  text-underline-offset: 0.15em;
+}
+
+.project-page__overview-link:hover,
+.project-page__overview-link:focus-visible {
+  color: #93c5fd;
+}
+
 .project-page__repository {
   display: inline-flex;
   align-items: center;

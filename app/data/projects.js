@@ -2,9 +2,9 @@ export const projects = [
   {
     slug: "nearest-laundry",
     title: "Nearest Laundry",
-    category: "Full-stack platform",
+    category: "Laundry service platform",
     image: "/nearestlaundry/1.png",
-    alt: "Nearest Laundry full-stack web application",
+    alt: "Nearest Laundry collection and dry-cleaning service Platform",
     gallery: [
       {
         src: "/nearestlaundry/1.png",
@@ -16,29 +16,27 @@ export const projects = [
       { src: "/nearestlaundry/5.png", alt: "Nearest Laundry website section" },
       { src: "/nearestlaundry/111.png", alt: "Nearest Laundry website detail" },
     ],
+    overviewHeading: "Convenient care from collection to delivery",
     summary:
-      "A city services platform with employee management, role-based access, and a dedicated admin dashboard.",
-    technologies: [
-      "Next.js",
-      "React",
-      "Redux Toolkit",
-      "RTK Query",
-      "Express.js",
-      "MongoDB",
-      "JWT",
-      "Cloudinary",
-    ],
+      "An online laundry and dry-cleaning platform for browsing garment-care services and arranging collections.",
+    technologies: ["Next.js", "React", "Bootstrap", "Axios", "React Hook Form"],
     overview:
-      "CityHub brings everyday administration into one place. The platform combines a public-facing website with a dashboard for managing employees, users, notifications, and multi-step submissions.",
+      "The Nearest Laundry website helps London customers arrange laundry and garment care through an online booking experience. It presents collection scheduling and services including wash and fold, dry cleaning, ironing, alterations, and shoe repair. The project also includes dedicated buyer, staff, and admin dashboards for managing orders and day-to-day service operations.",
+    overviewLinks: [
+      {
+        text: "Nearest Laundry website",
+        url: "https://www.nearestlaundry.com/",
+      },
+    ],
     highlights: [
-      "Role-based access and employee management",
-      "Notification and multi-step form workflows",
-      "Profile image uploads with Cloudinary",
-      "Separate Next.js website and React dashboard",
+      "Online collection scheduling and order booking",
+      "Service catalog for laundry, dry cleaning, ironing, alterations, and shoe repair",
+      "Pickup and delivery information for customers",
+      "Dedicated buyer, staff, and admin dashboards",
     ],
     sources: [
       {
-        label: "View source",
+        label: "https://github.com/OSCAR-OD/Nearest-Laundry-Website",
         url: "https://github.com/OSCAR-OD/Nearest-Laundry-Website",
       },
     ],
@@ -46,39 +44,39 @@ export const projects = [
   {
     slug: "noormahal-palace",
     title: "Noormahal Palace",
-    category: "Planning & analysis",
+    category: "Hotel & hospitality",
     image: "/noormahal/2.png",
-    alt: "Software development project management documentation",
+    alt: "Noor Mahal Palace hotel website and room booking form",
     gallery: [
-      { src: "/noormahal/1.png", alt: "Noor Mahal Palace website home page" },
-      { src: "/noormahal/2.png", alt: "Noor Mahal Palace website section" },
-      { src: "/noormahal/3.png", alt: "Noor Mahal Palace website section" },
-      { src: "/noormahal/4.png", alt: "Noor Mahal Palace website section" },
-      { src: "/noormahal/5.png", alt: "Noor Mahal Palace website section" },
-      { src: "/noormahal/111.png", alt: "Noor Mahal Palace website detail" },
-      { src: "/noormahal/112.png", alt: "Noor Mahal Palace website detail" },
+      { src: "/noormahal/1.png", alt: "Noor Mahal Palace hotel homepage" },
+      { src: "/noormahal/2.png", alt: "Noor Mahal Palace room booking form" },
+      { src: "/noormahal/3.png", alt: "Noor Mahal Palace hotel section" },
+      { src: "/noormahal/4.png", alt: "Noor Mahal Palace hotel section" },
+      { src: "/noormahal/5.png", alt: "Noor Mahal Palace hotel section" },
+      { src: "/noormahal/111.png", alt: "Noor Mahal Palace hotel detail" },
+      { src: "/noormahal/112.png", alt: "Noor Mahal Palace hotel detail" },
     ],
+    overviewHeading: "A royal stay, planned online",
     summary:
-      "A complete project-planning case study for an employee management system, from requirements to risk and budget analysis.",
-    technologies: [
-      "Requirements analysis",
-      "System design",
-      "Process modeling",
-      "Effort estimation",
-      "Risk analysis",
-      "Quality assurance",
-    ],
+      "A hospitality website presenting Noor Mahal's rooms, dining, wellness, events, and a hotel reservation entry point.",
+    technologies: ["Next.js", "React", "Bootstrap", "Swiper", "React Date Range"],
     overview:
-      "This project documents the planning of an employee management system (IManager). It moves from stakeholder and feasibility analysis through process models, estimates, diagrams, risk planning, and budgeting.",
+      "The Noor Mahal Palace website showcases the property in Karnal and its heritage-inspired setting alongside rooms and suites, dining, wellness, events, and guest experiences. A prominent reservation form lets visitors enter check-in and check-out dates, room count, and guest count to begin planning a stay.",
+    overviewLinks: [
+      {
+        text: "Noor Mahal Palace website",
+        url: "https://noormahalpalace.com/",
+      },
+    ],
     highlights: [
-      "Stakeholder and feasibility studies",
-      "Process models and system diagrams",
-      "Effort, risk, and budget estimation",
-      "Software quality assurance planning",
+      "Reservation form for dates, rooms, and guest count",
+      "Rooms and suites showcase",
+      "Dining, spa, experiences, and event information",
+      "Visual presentation of the palace and guest amenities",
     ],
     sources: [
       {
-        label: "View source",
+        label: "https://github.com/OSCAR-OD/noormahal-front",
         url: "https://github.com/OSCAR-OD/noormahal-front",
       },
     ],
@@ -88,7 +86,7 @@ export const projects = [
     title: "Neemsah International",
     category: "Web application",
     image: "/neemsah/1.png",
-    alt: "SmartCity application built with React and Laravel",
+    alt: "Neemsah International – Corporate Website & Employee Management Dashboard",
     gallery: [
       { src: "/neemsah/1.png", alt: "Neemsah International website home page" },
       { src: "/neemsah/2.png", alt: "Neemsah International website section" },
@@ -97,11 +95,22 @@ export const projects = [
       { src: "/neemsah/5.png", alt: "Neemsah International website section" },
       { src: "/neemsah/6.png", alt: "Neemsah International website detail" },
     ],
+    overviewHeading: "Industrial solutions, clearly presented",
     summary:
-      "A React and Laravel service experience designed to make essential city services easier to find and use.",
-    technologies: ["React", "Laravel", "CSS"],
+      "Neemsah International – Corporate Website & Employee Management Dashboard",
+    technologies: ["Next.js", "React.js", "Node.js", "MongoDB", "CSS3", "Bootstrap"],
     overview:
-      "SmartCity pairs a React interface with a Laravel backend to present useful services for city residents through a straightforward, modern web experience.",
+      "Developed and maintained the main corporate website neemsah.com, showcasing the company's industrial machinery solutions, products, services, and business information. Also developed a dedicated internal dashboard back-office.neemsah.com for Back Office, Sales, and Service employees to manage daily operations, business activities, and internal workflows.",
+    overviewLinks: [
+      {
+        text: "neemsah.com",
+        url: "https://neemsah.com",
+      },
+      {
+        text: "back-office.neemsah.com",
+        url: "https://back-office.neemsah.com/",
+      },
+    ],
     highlights: [
       "React-based responsive interface",
       "Laravel application backend",
@@ -109,7 +118,7 @@ export const projects = [
     ],
     sources: [
       {
-        label: "View source",
+        label: "https://github.com/OSCAR-OD/neemsah-admin",
         url: "https://github.com/OSCAR-OD/neemsah-admin",
       },
     ],
@@ -117,37 +126,38 @@ export const projects = [
   {
     slug: "shopixim-bazar",
     title: "Shopixim Bazar",
-    category: "Web & commerce",
+    category: "E-commerce",
     image: "/shopixim/1.png",
-    alt: "Shopixim Bazar website and commerce project",
+    alt: "Shopixim Bazaar grocery Platform",
     gallery: [
-      { src: "/shopixim/1.png", alt: "Shopixim Bazar website home page" },
-      { src: "/shopixim/2.png", alt: "Shopixim Bazar website section" },
-      { src: "/shopixim/3.png", alt: "Shopixim Bazar website section" },
-      { src: "/shopixim/4.png", alt: "Shopixim Bazar website section" },
-      { src: "/shopixim/5.png", alt: "Shopixim Bazar website section" },
-      { src: "/shopixim/6.png", alt: "Shopixim Bazar website detail" },
+      { src: "/shopixim/1.png", alt: "Shopixim Bazaar featured grocery products" },
+      { src: "/shopixim/2.png", alt: "Shopixim Bazaar product browsing page" },
+      { src: "/shopixim/3.png", alt: "Shopixim Bazaar storefront section" },
+      { src: "/shopixim/4.png", alt: "Shopixim Bazaar storefront section" },
+      { src: "/shopixim/5.png", alt: "Shopixim Bazaar storefront section" },
+      { src: "/shopixim/6.png", alt: "Shopixim Bazaar product detail" },
     ],
+    overviewHeading: "Everyday groceries, easier to discover",
     summary:
-      "Custom WordPress websites built around responsive layouts, practical integrations, and straightforward content management.",
-    technologies: [
-      "WordPress",
-      "Elementor",
-      "WooCommerce",
-      "Gravity Forms",
-      "Plugin integration",
-    ],
+      "A grocery storefront for discovering fresh products through featured offers, categories, and price filters.",
+    technologies: ["Next.js", "React"],
     overview:
-      "A collection of WordPress builds and customizations, covering site configuration, theme work, forms, commerce, and plugin integrations for different content needs.",
+      "The Shopixim Bazaar live storefront presents an online grocery shopping experience with promotional product banners and a catalog for browsing everyday food items. It includes category and price-filter controls, along with familiar cart, wishlist, account, and product-comparison entry points.",
+    overviewLinks: [
+      {
+        text: "Shopixim Bazaar live storefront",
+        url: "https://ecommerce-website-one-mu.vercel.app/",
+      },
+    ],
     highlights: [
-      "Theme customization and responsive layouts",
-      "WooCommerce storefront setup",
-      "Form and plugin integrations",
-      "Performance-minded site configuration",
+      "Promotional banners and featured grocery items",
+      "Product discovery by category and price",
+      "Cart, wishlist, and account entry points",
+      "Product comparison controls",
     ],
     sources: [
       {
-        label: "View source",
+        label: "https://ecommerce-website-one-mu.vercel.app/",
         url: "https://ecommerce-website-one-mu.vercel.app/",
       },
     ],

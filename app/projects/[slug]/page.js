@@ -17,6 +17,35 @@ export async function generateMetadata({ params }) {
     : { title: "Project | Oscar Deb" };
 }
 
+function renderOverview(overview, links) {
+  let position = 0;
+  const content = [];
+
+  links.forEach((link) => {
+    const linkStart = overview.indexOf(link.text, position);
+    if (linkStart === -1) {
+      throw new Error(`Overview link text not found: ${link.text}`);
+    }
+
+    content.push(overview.slice(position, linkStart));
+    content.push(
+      <a
+        className="project-page__overview-link"
+        href={link.url}
+        key={link.url}
+        target="_blank"
+        rel="noreferrer"
+      >
+        {link.text}
+      </a>
+    );
+    position = linkStart + link.text.length;
+  });
+
+  content.push(overview.slice(position));
+  return content;
+}
+
 export default function ProjectPage({ params }) {
   const project = projects.find((item) => item.slug === params.slug);
   if (!project) notFound();
@@ -46,8 +75,8 @@ export default function ProjectPage({ params }) {
       <div className="project-page__content">
         <section className="project-page__overview">
           <p className="project-page__eyebrow">Project overview</p>
-          <h2>Built to solve a real workflow.</h2>
-          <p>{project.overview}</p>
+          <h2>{project.overviewHeading}</h2>
+          <p>{renderOverview(project.overview, project.overviewLinks)}</p>
           {project.sources?.length > 0 && (
             <div className="project-page__sources">
               {project.sources.map((source) => (
