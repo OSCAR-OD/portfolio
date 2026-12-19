@@ -48,14 +48,21 @@ export default function ProjectPage({ params }) {
           <p className="project-page__eyebrow">Project overview</p>
           <h2>Built to solve a real workflow.</h2>
           <p>{project.overview}</p>
-          <a
-            className="project-page__repository"
-            href={project.repository}
-            target="_blank"
-            rel="noreferrer"
-          >
-            View source <FiArrowUpRight aria-hidden="true" />
-          </a>
+          {project.sources?.length > 0 && (
+            <div className="project-page__sources">
+              {project.sources.map((source) => (
+                <a
+                  className="project-page__repository"
+                  href={source.url}
+                  key={`${source.label}-${source.url}`}
+                  target="_blank"
+                  rel="noreferrer"
+                >
+                  {source.label} <FiArrowUpRight aria-hidden="true" />
+                </a>
+              ))}
+            </div>
+          )}
         </section>
 
         <aside className="project-page__details">

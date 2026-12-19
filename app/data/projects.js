@@ -36,7 +36,12 @@ export const projects = [
       "Profile image uploads with Cloudinary",
       "Separate Next.js website and React dashboard",
     ],
-    repository: "https://github.com/OSCAR-OD/CityHub-Next.js-Frontend",
+    sources: [
+      {
+        label: "View source",
+        url: "https://github.com/OSCAR-OD/Nearest-Laundry-Website",
+      },
+    ],
   },
   {
     slug: "noormahal-palace",
@@ -71,8 +76,12 @@ export const projects = [
       "Effort, risk, and budget estimation",
       "Software quality assurance planning",
     ],
-    repository:
-      "https://github.com/OSCAR-OD/Software-Development-Project-Management",
+    sources: [
+      {
+        label: "View source",
+        url: "https://github.com/OSCAR-OD/noormahal-front",
+      },
+    ],
   },
   {
     slug: "neemsah-international",
@@ -98,7 +107,12 @@ export const projects = [
       "Laravel application backend",
       "Resident-focused service navigation",
     ],
-    repository: "https://github.com/OSCAR-OD/SmartCity-a-Laravel-React-Project",
+    sources: [
+      {
+        label: "View source",
+        url: "https://github.com/OSCAR-OD/neemsah-admin",
+      },
+    ],
   },
   {
     slug: "shopixim-bazar",
@@ -131,6 +145,11 @@ export const projects = [
       "Form and plugin integrations",
       "Performance-minded site configuration",
     ],
-    repository: "https://github.com/OSCAR-OD/Wordpress-Knowledeges",
+    sources: [
+      {
+        label: "View source",
+        url: "https://ecommerce-website-one-mu.vercel.app/",
+      },
+    ],
   },
 ];
