@@ -11,6 +11,7 @@ import "./Work.css";
 
 const Work = () => {
   const trackRef = useRef(null);
+  const isLoadingProjectRef = useRef(false);
   const [loadingProjectSlug, setLoadingProjectSlug] = useState(null);
   const motionRef = useRef({ offset: 0, direction: 1, remaining: 0 });
   const dragRef = useRef({
@@ -37,7 +38,11 @@ const Work = () => {
       const deltaTime = previousTime ? Math.min(time - previousTime, 32) : 16;
       previousTime = time;
 
-      if (loopWidth > 0 && dragRef.current.pointerId === null) {
+      if (
+        loopWidth > 0 &&
+        !isLoadingProjectRef.current &&
+        dragRef.current.pointerId === null
+      ) {
         const motion = motionRef.current;
         const isNudging = motion.remaining > 0;
         const speed = isNudging ? 0.42 : reducedMotion ? 0 : 0.035;
@@ -141,6 +146,7 @@ const Work = () => {
           return;
         }
 
+        isLoadingProjectRef.current = true;
         setLoadingProjectSlug(project.slug);
       }}
     >
