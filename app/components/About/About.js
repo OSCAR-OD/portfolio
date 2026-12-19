@@ -9,7 +9,7 @@ const About = () => {
           <h2 className="about__title">About</h2>
           <p className="about__description">
             Hello there! I'm Oscar, a
-            <strong> Fullstack </strong> Website designer 
+            <strong> Full-stack </strong> Website designer 
             and Web Application developer 
            from Bangladesh. I have completed studying CSE from AIUB 
            and passionate to do exciting project for 

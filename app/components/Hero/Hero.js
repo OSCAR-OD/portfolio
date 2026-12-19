@@ -27,7 +27,7 @@ const Hero = () => {
         WEB DEVELOPER. */}
       </h1>
       <p className="hero__description">
-        A passionate <strong>Fullstack </strong> Web Designer and 
+        A passionate <strong>Full-stack </strong> Web Designer and 
         Web Application developer and specialized in building 
         stunning pixel-perfect interactive websites/applications.
       </p>
